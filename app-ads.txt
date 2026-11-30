@@ -13682,5 +13682,4 @@ omnifytv.com,pqsCoRfJvb9DYRGE,RESELLER
 yandex.com,310743085,RESELLER
 xad.com,589,RESELLER,81cbf0a75a5e0e9a
 
-# Extra lines (blue + red only) - 2026-11-29: Google line removed by CAS on 2026-11-27; app IDs ca-app-pub-9041187040625593~...
 google.com, pub-9041187040625593, DIRECT, f08c47fec0942fa0
